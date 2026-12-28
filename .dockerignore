@@ -1,0 +1,5 @@
+# Send only what the image needs. This also keeps the password file out.
+*
+!app/
+!requirements.txt
+**/__pycache__/

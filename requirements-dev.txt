@@ -1,0 +1,9 @@
+# Tests use the ready-made driver, so no C compiler is needed.
+fastapi==0.169.0
+psycopg[binary]==3.3.11
+psycopg-pool==3.3.4
+redis==8.2.1
+fakeredis==2.42.0
+httpx==0.29.0
+pytest==9.2.0
+ruff==0.17.8
